@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:widgets_app/config/menu_items/menu_items.dart';
+import 'package:widgets_app/presentation/screens/buttons/button_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -47,7 +48,9 @@ class _CustomListTile extends StatelessWidget {
       title: Text(menuItem.title),
       subtitle: Text(menuItem.subtitle),
       onTap: (){
-        //TODO: navegar a otra pantalla
+        Navigator.of(context).push(
+          MaterialPageRoute<void>(builder: (context)=>ButtonScreen())
+        );
       },
     );
   }
