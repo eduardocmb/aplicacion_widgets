@@ -13,7 +13,7 @@ class MainApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      theme: AppTheme(color: 5, brightness: Brightness.light).getTheme(),
+      theme: AppTheme(color: 6, brightness: Brightness.light).getTheme(),
       home: HomeScreen()
     );
   }
