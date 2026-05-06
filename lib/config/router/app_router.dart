@@ -1,0 +1,18 @@
+import 'package:go_router/go_router.dart';
+import 'package:widgets_app/presentation/screens/screens.dart';
+
+final GoRouter appRouter = GoRouter(
+  routes: <RouteBase>[
+    GoRoute(
+      name: HomeScreen.name,
+      path: '/',
+      builder: (context, state) {
+        return HomeScreen();
+      },
+      routes: <RouteBase>[
+      GoRoute(name: ButtonScreen.name, path: '/buttons', builder:(context, state)=>ButtonScreen()),
+      GoRoute(name: CardScreens.name, path: '/cards', builder: (context, state) => CardScreens())
+    ]
+  ),
+  ],
+);

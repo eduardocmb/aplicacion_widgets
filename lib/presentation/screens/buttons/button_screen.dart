@@ -1,13 +1,12 @@
 import 'package:flutter/material.dart';
 
 class ButtonScreen extends StatelessWidget {
-  ButtonScreen({super.key});
-
+  static const String name = 'buttons_screen';
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('Texto de prueba'),
+        title: Text('Buttons Screen'),
       ),
       body: Placeholder(),
     );
