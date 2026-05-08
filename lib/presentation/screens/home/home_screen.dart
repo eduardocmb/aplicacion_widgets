@@ -48,7 +48,7 @@ class _CustomListTile extends StatelessWidget {
       trailing: Icon(Icons.arrow_forward_ios, color: colors.primary,),
       title: Text(menuItem.title),
       subtitle: Text(menuItem.subtitle),
-      onTap: ()=>context.pushNamed(menuItem.name)
+      onTap: ()=>context.push(menuItem.link)
     );
   }
 }
