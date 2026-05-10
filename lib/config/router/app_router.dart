@@ -13,7 +13,8 @@ final GoRouter appRouter = GoRouter(
       GoRoute(name: ButtonScreen.name, path: '/buttons', builder:(context, state)=>ButtonScreen()),
       GoRoute(name: CardScreens.name, path: '/cards', builder: (context, state) => CardScreens()),
       GoRoute(name: ProgressScreen.name, path: '/progress', builder: (context, state)=>ProgressScreen()),
-      GoRoute(name: SnackbarScreen.name, path: '/snackbars', builder: (context, state)=>SnackbarScreen())
+      GoRoute(name: SnackbarScreen.name, path: '/snackbars', builder: (context, state)=>SnackbarScreen()),
+      GoRoute(name: AnimatedScreen.name, path: '/animated', builder: (context, state)=>AnimatedScreen()),
     ]
   ),
   ],
