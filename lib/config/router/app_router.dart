@@ -15,6 +15,7 @@ final GoRouter appRouter = GoRouter(
       GoRoute(name: ProgressScreen.name, path: '/progress', builder: (context, state)=>ProgressScreen()),
       GoRoute(name: SnackbarScreen.name, path: '/snackbars', builder: (context, state)=>SnackbarScreen()),
       GoRoute(name: AnimatedScreen.name, path: '/animated', builder: (context, state)=>AnimatedScreen()),
+      GoRoute(name: UiControlScreen.name, path: '/ui-controls', builder: (context, state)=>UiControlScreen()),
     ]
   ),
   ],

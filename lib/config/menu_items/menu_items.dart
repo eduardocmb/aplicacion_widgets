@@ -1,6 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:widgets_app/presentation/screens/screens.dart';
-
 class MenuItems {
   final String title;
   final String subtitle;
@@ -44,5 +42,11 @@ const appMenuItems = <MenuItems>[
     subtitle: 'Stateful widget animado',
     link: '/animated',
     icon: Icons.check_box_outlined
+  ),
+  MenuItems(
+    title: 'UI Controls + Tiles',
+    subtitle: 'Serie de Controles',
+    link: '/ui-controls',
+    icon: Icons.car_rental_outlined
   ),
 ];
