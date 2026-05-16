@@ -18,6 +18,9 @@ final GoRouter appRouter = GoRouter(
       GoRoute(name: UiControlScreen.name, path: '/ui-controls', builder: (context, state)=>UiControlScreen()),
       GoRoute(name: AppTutorialScreen.name, path: '/tutorial', builder: (context, state)=>AppTutorialScreen()),
       GoRoute(name: InfiniteScrollScreen.name, path: '/infinite-scroll', builder: (context, state)=>InfiniteScrollScreen()),
+      GoRoute(name: CounterScreen.name, path: '/counter', builder: (context, state)=>CounterScreen()),
+      GoRoute(name: ThemeChangerScreen.name, path: '/themechanger', builder: (context, state)=>ThemeChangerScreen()),
+      
     ]
   ),
   ],

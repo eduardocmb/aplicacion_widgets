@@ -7,4 +7,5 @@ export 'package:widgets_app/presentation/screens/ui_control/ui_control_screen.da
 export 'package:widgets_app/presentation/screens/buttons/button_screen.dart';
 export 'package:widgets_app/presentation/screens/cards/card_screens.dart';
 export 'package:widgets_app/presentation/screens/home/home_screen.dart';
-
+export 'package:widgets_app/presentation/screens/counter/counter_screen.dart';
+export 'package:widgets_app/presentation/screens/theme_changer/theme_changer_screen.dart';

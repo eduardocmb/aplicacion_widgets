@@ -1,18 +1,31 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:widgets_app/config/menu_items/menu_items.dart';
+import 'package:widgets_app/presentation/providers/theme_mode_provider.dart';
+import 'package:widgets_app/presentation/widgets/drawers/side_menu.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-class HomeScreen extends StatelessWidget {
+class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
   static const String name = 'home_screen';
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    bool currentTheme = ref.watch(themeModeProvider);
+    final scaffoldKey = GlobalKey<ScaffoldState>();
     return Scaffold(
+      key: scaffoldKey,
       appBar: AppBar(
         title: const Text('Flutter + Material 3', ),
+        actions: [
+          IconButton(onPressed: (){
+            ref.read(themeModeProvider.notifier).state = !currentTheme;
+            
+          }, icon: Icon(currentTheme ? Icons.light_mode : Icons.dark_mode))
+        ],
       ),
-      body: _HomeView()
+      body: _HomeView(),
+      drawer: SideMenu(scaffoldKey: scaffoldKey),
     );
   }
 }
